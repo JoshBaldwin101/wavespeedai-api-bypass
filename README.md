@@ -20,6 +20,8 @@
 
 This is an unofficial client. It is not affiliated with WaveSpeed.
 
+Copyright (c) 2026 Josh Baldwin. All rights reserved. See [COPYRIGHT](COPYRIGHT).
+
 You paste a WaveSpeed key, pick a workflow, and run a generation. Cost is estimated before you confirm. Jobs show up in a history panel. Billing stays on your WaveSpeed account. This site never sits in the middle of those requests.
 
 ## What it does
